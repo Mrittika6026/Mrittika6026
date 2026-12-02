@@ -19,7 +19,7 @@ My research focuses on:
 - Multimodal fusion of CNN and LLM features for medical image analysis
 - Explainable AI (XAI) for model interpretability
 
-I have a paper under review in **Advanced Intelligent Systems (Wiley, IF 6.1)** and a published work in **IEEE** on sentiment analysis.
+I have a manuscript accepted for publication in **Advanced Intelligent Systems (Wiley, IF 6.1)** and a published work in **IEEE** on sentiment analysis.
 
 ---
 
