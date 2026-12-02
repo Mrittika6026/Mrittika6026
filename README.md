@@ -44,7 +44,7 @@ I have a paper under review in **Advanced Intelligent Systems (Wiley, IF 6.1)** 
 
 | Project | Description |
 |---|---|
-| [Breast Cancer Multimodal Diagnosis](https://github.com/Mrittika6026/bgca-multimodal) | CNN + LLM feature fusion with XAI — Under review at Wiley (IF 6.1) |
+| [Breast Cancer Multimodal Diagnosis](https://github.com/Mrittika6026/bgca-multimodal) | CNN + LLM feature fusion with XAI — Accepted for publication at Advanced Intelligent System, Wiley (IF 6.1) |
 | AI-Generated Image Detection | Contrastive learning with frequency domain features on MSCOCO — On-going |
 | [Mental Health Chatbot API](https://github.com/Mrittika6026/Mental-Health-Chatbot-API) | RAG with FAISS + GPT-3.5-Turbo for structured mental health insights |
 
